@@ -1,7 +1,7 @@
 """Campus Coffee Shop Ordering System — CSC-154 Stage 3: Customer ordering.
 
 The application stores menu changes and orders in memory for the current session.
-No accounts, real payments, or external services are used.
+No accounts, no real payments, or external services are used.
 """
 
 from dataclasses import dataclass
