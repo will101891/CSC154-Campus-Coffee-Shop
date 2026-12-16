@@ -1,5 +1,4 @@
 """Campus Coffee Shop Ordering System — CSC-154 Stage 4: Barista order management.
-
 The application stores menu changes and orders in memory for the current session.
 No accounts, real payments, or external services are used.
 """
