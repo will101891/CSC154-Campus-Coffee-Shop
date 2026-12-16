@@ -1,4 +1,4 @@
-"""CSC-154 Campus Coffee Shop Ordering System - Stage 2."""
+"""CSC-154 Campus Coffee Shop Ordering System - Stage 1."""
 
 
 def main():
