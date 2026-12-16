@@ -1,8 +1,6 @@
 """Campus Coffee Shop Ordering System — CSC-154 Stage 6: Persistent storage and validation.
+The application saves menu changes and orders to a local JSON file."""
 
-The application saves menu changes and orders to a local JSON file.
-No accounts, real payments, or external services are used.
-"""
 
 from dataclasses import dataclass
 import json
